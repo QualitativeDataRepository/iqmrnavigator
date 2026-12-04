@@ -18,6 +18,9 @@ jobs:
       - name: Setup Ruby for use with actions
         uses: actions/setup-ruby@v1
 
+      - name: Configure Bundler path
+        run: bundle config set path 'vendor/bundle'
+
       - name: Cache
         id: cache
         uses: actions/cache@v4
@@ -31,7 +34,7 @@ jobs:
         if: steps.cache.outputs.cache-hit != 'true'
         run: |
           gem install bundler
-          bundle install --path vendor/bundle
+          bundle install
 
       - name: Build website
         run: |
