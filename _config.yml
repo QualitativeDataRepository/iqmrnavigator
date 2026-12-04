@@ -1,8 +1,8 @@
-title: IQMR 2026
+title: IQMR 2027
 alt_title: IQMR Navigator
 preposition: ''
 description: >-
-  Institute for Qualitative and Multi-Method Research (IQMR) 2026
+  Institute for Qualitative and Multi-Method Research (IQMR) 2027
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://iqmrnavigator.org" # the base hostname & protocol for your site, e.g. https://example.com
 
@@ -55,7 +55,7 @@ conference:
         menu:
           - name: Overview
             relative_url: /information
-          - name: IQMR 2026 Team
+          - name: IQMR 2027 Team
             relative_url: /information/iqmr-team
           - name: Dining and Attractions
             relative_url: /information/dining-attractions 
@@ -165,7 +165,7 @@ conference:
 
   # Information boxes
   info_bars:
-    - title: Welcome to the IQMR 2026 Weekend Workshops
+    - title: Welcome to the IQMR 2027 Weekend Workshops
       color: primary
       text: |
         The "Advances in Qualitative and Multi-Method Research" (AQMMR) Workshop and the "Emerging Methodologists Workshop" (EMW) are for invited participants only. IQMR participants are encouraged to spend the weekend getting to know each other better and enjoying the beautiful central New York region.

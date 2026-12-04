@@ -8,7 +8,7 @@ title: Frequently Asked Questions (FAQ)
 {: .module-sub }
 
   - **I am having a difficult time registering with Syracuse University to obtain my Syracuse University number. What should I do?**
-      - Registration has changed in 2026 -- details to come
+      - See the [SU Registration and ID page](/participants/syracuse-registration) for step-by-step instructions
 
 
   - **Will the modules run at the same time, or is it possible to attend sessions from different modules?**
@@ -39,7 +39,7 @@ title: Frequently Asked Questions (FAQ)
 
 
   - **Do I need to attend a research design session – in which I comment on other people’s designs, every day?**  
-      - Research design sessions are held on every instructional day with the exception of the first Sunday and the last Friday, so eight days total. We expect you to sign up for research design session on five of those days – in addition to the session in which you present your research design (so you’ll attend a total of six sessions). Participating in these sessions is a great way both to learn from and about what others do and to give constructive feedback, not to mention how much it benefits the recipients.
+      - Research design sessions are held on every instructional day with the exception of the first Monday and the last Friday, so eight days total. We expect you to sign up for research design session on five of those days – in addition to the session in which you present your research design (so you’ll attend a total of six sessions). Participating in these sessions is a great way both to learn from and about what others do and to give constructive feedback, not to mention how much it benefits the recipients.
 
 
 ## Logistics

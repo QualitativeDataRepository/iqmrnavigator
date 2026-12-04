@@ -1,11 +1,11 @@
 ---
 layout: page
-title: Interpretation and History (Modules 32, 36)
+title: Interpretation and History (Modules 29, 33)
 ---
 
-Thursday, June 25; Friday, June 26
+Thursday, June 24; Friday, June 25
 {: #module-date}
-Eggers Hall, Room 018
+Location TBA
 {: .module-location}
 
 
@@ -16,8 +16,8 @@ What is historical interpretation? In one sense interpretation is a part of all 
 
 ***Participants may enter the module sequence after it has begun, but their doing so is discouraged.***
 
-## Interpretation and History I (M32, June 25)
-{: #m32 .module-sub }
+## Interpretation and History I (M29, June 24)
+{: #m29 .module-sub }
 
 ### 8:45am - 10:15am – SESSION 1: What is history? 
 
@@ -73,8 +73,8 @@ Suggested readings:
 
   - Joan Wallach Scott, *Gender and the Politics of History* (1988; 2018 edition)
 
-## Interpretation and History II (M36, June 26)
-{: #m36 .module-sub }
+## Interpretation and History II (M33, June 25)
+{: #m33 .module-sub }
 
 ### 8:45am - 10:15am – SESSION 1: Analyzing History
 

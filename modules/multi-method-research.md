@@ -3,9 +3,9 @@ layout: page
 title: Multi-Method Research (Modules 26, 30, 34)
 ---
 
-Wednesday, June 24; Thursday, June 25; Friday, June 26
+Wednesday, June 23; Thursday, June 24; Friday, June 25
 {: #module-date}
-Eggers Hall, Room 032
+Location TBA
 {: .module-location}
 
 **Jaye Seawright (Northwestern University)**
@@ -24,7 +24,7 @@ Each module includes hands-on activities (ranging from in-room focus groups to g
 
 ***Participants may enter the module sequence after it has begun, but their doing so is discouraged.***
 
-## Foundations of Multi-Method Design (M26, June 24)
+## Foundations of Multi-Method Design (M26, June 23)
 {: #m26 .module-sub }
 
 This module works through multiple ideas about how to combine qualitative and quantitative research techniques within a single project, working through these concepts with an eye to applications that use regression and similar techniques (e.g., logit, probit, multilevel models) as the quantitative side of an overall design. The goal is to explore optimal research design choices, consider potential weaknesses of such designs, and encounter ideas at the cutting edge of methodological thought in the relevant research traditions.
@@ -69,7 +69,7 @@ Suggested readings:
 
 This session is an applied lab in which individual and group activities create a space to experiment with and explore the advantages and limitations of the methodological ideas discussed in today's sessions while they are fresh. There will be a mix of statistical activities presented in R, qualitative tasks using online primary- and secondary-source research, and group discussion.
 
-## Experiments and Natural Experiments (M30, June 25)
+## Experiments and Natural Experiments (M30, June 24)
 {: #m30 .module-sub }
 
 This module extends the ideas about mixed- and multi-method design to contexts beyond regression, including natural experiments and laboratory/survey/field experiments.
@@ -106,7 +106,7 @@ Suggested readings:
 
 This session is an applied lab in which individual and group activities create a space to experiment with and explore the advantages and limitations of the methodological ideas discussed in today's sessions while they are fresh. We do not have the time, human-subjects approval, or resources to implement full-scale experiments live online or in the world this afternoon, but we can and will design multi-method experiments, as well as looking at how to add case-study tests to published natural experiments. Once again, there will be a mix of statistical activities presented in R, qualitative tasks including interview/focus group design, and group discussion.
 
-## Machine Learning and Advanced Integration (M34, June 26)
+## Machine Learning and Advanced Integration (M34, June 25)
 {: #m34 .module-sub }
 
 Today's sessions push toward the cutting edge of mixed- and multi-method research design, incorporating machine learning and AI into our thinking about process tracing, case interpretation, and qualitative research, and discussing ways that mixes of these methods and other statistical techniques with qualitative knowledge can help meet longstanding qualitative goals regarding concept formation and measurement.

@@ -1,11 +1,11 @@
 ---
 layout: page
-title: "Qualitative Causal Inference: From Fundamentals to Process Tracing Applications (Modules 2, 6)"
+title: "Qualitative Causal Inference: From Fundamentals to Process Tracing Applications (Modules 3, 7)"
 ---
 
-Monday, June 15; Tuesday, June 16
+Tuesday, June 15; Wednesday, June 16
 {: #module-date}
-Eggers Hall, Room 010
+Location TBA
 {: .module-location}
 
 **David Waldner (University of Virginia)**
@@ -14,10 +14,10 @@ This module introduces students to *Qualitative Causal Inference (QCI),* a hybri
 
 ***Participants may enter the module sequence after it has begun, but their doing so is discouraged.***
 
-## Qualitative Causal Inference: Fundamentals and Applications I (M2, June 15)
-{: #m2 .module-sub }
+## Qualitative Causal Inference: Fundamentals and Applications I (M3, June 15)
+{: #m3 .module-sub }
 
-In Part I (Module 2) David Waldner outlines the fundamentals of QCI, contrasting it to two alternative models of inference: identification-based causal inference, which is associated with the so-called 'credibility revolution' in quantitative social science, and the detective model of causal inference, which typically takes the form, in qualitative research, of process tracing. In these sessions students will learn how to specify causal graphs in order to achieve unit-level causal inference, with attention to the mitigation of three potential sources of bias:
+In Part I (Module 3) David Waldner outlines the fundamentals of QCI, contrasting it to two alternative models of inference: identification-based causal inference, which is associated with the so-called 'credibility revolution' in quantitative social science, and the detective model of causal inference, which typically takes the form, in qualitative research, of process tracing. In these sessions students will learn how to specify causal graphs in order to achieve unit-level causal inference, with attention to the mitigation of three potential sources of bias:
 
 (1) spuriousness and endogeneity via the construction of a 'front-door path' that indicates causal continuity between X and Y; (2) confounding variable bias by checking for the presence of a "back-door path" that produces a non-causal association between X and Y; (3) measurement error by checking for the presence of a 'side-door path' that complicates taking the pre-treatment value of the outcome variable as a proxy measure of the counterfactual (and inherently unobservable) value of the outcome under control.
 
@@ -39,10 +39,10 @@ In Part I (Module 2) David Waldner outlines the fundamentals of QCI, contrasting
 
   - Waldner. *Qualitative Causal Inference and Explanation*. Chapter 4.
 
-## Qualitative Causal Inference: Fundamentals and Applications II (M6, June 16)
-{: #m6 .module-sub }
+## Qualitative Causal Inference: Fundamentals and Applications II (M7, June 16)
+{: #m7 .module-sub }
 
-In Part II (Module 6) we learn how to apply qualitative causal inference to our research projects. Session 1 begins with the most basic question students would have: given a research project, how do we construct causal graphs and event-history maps and how do we test hypotheses? This session helps students answer that question in two ways: guidelines and recommended best practices along with multiple examples in which verbal arguments in published research are translated into causal graphs. Session 2 pivots from the construction of causal graphs and event-history maps to their evaluation: what are the criteria for determining whether we can claim a valid, unit-level causal inference? And what do we do if we cannot make that claim? Session 2 concludes with discussion of mediation strategies. Given that the world may not cooperate with our creative theorizing and rigorous methodological practices, we may conclude that our causal claims contain systematic errors or bias: What now? First, the session argues that detecting bias is the reward we receive for our hard work, as it is far easier to be ignorant of bias than to identify it. Second, the session presents three strategies of remediation: (1) signing the bias, (2) estimating relative magnitudes, and (3) "discretizing" outcomes. The session concludes with a discussion of what we can claim if these remediation measures are not sufficient to allay concerns about systematic errors: we can still make valuable contributions in the form of causal narratives. Session 3 is entirely devoted to open discussion of causal graphs presented by students. Here we will review best practices and give examples of how to construct causal graphs and event-history maps, while deriving a suite of hypothesis tests.
+In Part II (Module 7) we learn how to apply qualitative causal inference to our research projects. Session 1 begins with the most basic question students would have: given a research project, how do we construct causal graphs and event-history maps and how do we test hypotheses? This session helps students answer that question in two ways: guidelines and recommended best practices along with multiple examples in which verbal arguments in published research are translated into causal graphs. Session 2 pivots from the construction of causal graphs and event-history maps to their evaluation: what are the criteria for determining whether we can claim a valid, unit-level causal inference? And what do we do if we cannot make that claim? Session 2 concludes with discussion of mediation strategies. Given that the world may not cooperate with our creative theorizing and rigorous methodological practices, we may conclude that our causal claims contain systematic errors or bias: What now? First, the session argues that detecting bias is the reward we receive for our hard work, as it is far easier to be ignorant of bias than to identify it. Second, the session presents three strategies of remediation: (1) signing the bias, (2) estimating relative magnitudes, and (3) "discretizing" outcomes. The session concludes with a discussion of what we can claim if these remediation measures are not sufficient to allay concerns about systematic errors: we can still make valuable contributions in the form of causal narratives. Session 3 is entirely devoted to open discussion of causal graphs presented by students. Here we will review best practices and give examples of how to construct causal graphs and event-history maps, while deriving a suite of hypothesis tests.
 
 ### 8:45am - 10:15am – Best Practices and Illustrative Examples for Constructing Causal Graphs and Event-History Maps
 

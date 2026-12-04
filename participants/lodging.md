@@ -15,14 +15,14 @@ Syracuse University has a "'cuse trolley" that you can use to travel from the ai
 
 ![Cuse Shuttle](/assets/images/cuse-shuttle.png){:width="300px"}
 
-**IQMR 2026 Arrivals: The Trolley for arrivals to Syracuse will be replaced by an SU-branded minibus marked "'Cuse Transportation"**
+**IQMR 2027 Arrivals: The Trolley for arrivals to Syracuse will be replaced by an SU-branded minibus marked "'Cuse Transportation"**
 
 - ARRIVALS: On June 13, the route will start at Syracuse Hancock Airport at Terminal A, near the "SYR" sign, and run a continuous loop from Terminal A to Milton Hall and back. The trolley will depart from the airport every hour, on the hour (approximately), during the hours noted below.
-    - Saturday, June 13: 12:00 pm to 9:00 pm
+    - Sunday, June 13: 12:00 pm to 9:00 pm
 
-- DEPARTURES:  On June 26 and June 27, the trolley will pick participants up at Milton Hall and take them to the airport. The trolley will depart from Milton Hall every hour, on the hour (approximately), during the hours noted below.
-    - Friday, June 26: 5:00 pm to 9:00 pm
-    - Saturday, June 27: 7:00 am to 1:00 pm
+- DEPARTURES:  On June 25 and June 26, the trolley will pick participants up at Milton Hall and take them to the airport. The trolley will depart from Milton Hall every hour, on the hour (approximately), during the hours noted below.
+    - Friday, June 25: 5:00 pm to 9:00 pm
+    - Saturday, June 26: 7:00 am to 1:00 pm
 
 
 If you arrive in Syracuse outside the hours that the trolley is running, you have several options to travel between the airport and Milton Hall. To travel from the airport to Milton Hall, there are usually cabs available at the airport at Terminal A or B (i.e., at either end of the airport; follow the signs). You can use airport wifi (or your data plan on your phone, if it is activated), to call an Uber or a Lyft.
@@ -70,7 +70,7 @@ Milton Hall does not permit pets. Also, Syracuse University campus and housing a
 CHECKING IN AND OUT OF MILTON HALL 
 ----------------------------------
 
-Most IQMR participants will check into Milton Hall on Saturday, June 13. (A few participants who are traveling internationally will check in on Friday June 12.) If you arrive during normal business hours, there will be an IQMR staff member there to answer questions. 
+Most IQMR participants will check into Milton Hall on Sunday, June 13. (A few participants who are traveling internationally will check in on Saturday June 12.) If you arrive during normal business hours, there will be an IQMR staff member there to answer questions. 
 
 No matter at what hour you arrive at Milton Hall, there will be a lodging attendant available. If you arrive after normal business hours, you will need to call the on-call attendant; there will be a sign on the entrance door with the on-call phone number. The on-call attendant will be close by, but please be patient if it takes a little while for them to arrive to help you.
 
@@ -82,7 +82,7 @@ Please, before leaving the apartment at Milton Hall, ensure that you wash all th
 
 Also, please leave the key and fob with the front desk staff (Usual front desk staff will be on site from 8:00 a.m. to 8:00 p.m. If you leave at a time outside that window, a small blue bin will be available for you to leave your key and fob in). You may need to put these in an envelope -- available at the front desk -- if you have already discarded or lost the envelope in which your key and fob originally came.
 
-The [Cuse Trolley](#cuse-trolley-tofrom-the-airport) will pick up participants from Milton Hall between Friday, June 26, 5:00 p.m. to 9:00 p.m., and Saturday, June 27, 7:00 a.m. to 1:00 p.m., departing at every full hour.
+The [Cuse Trolley](#cuse-trolley-tofrom-the-airport) will pick up participants from Milton Hall between Friday, June 25, 5:00 p.m. to 9:00 p.m., and Saturday, June 26, 7:00 a.m. to 1:00 p.m., departing at every full hour.
 
 **Please note that you must check out of Milton Hall by Saturday, 8pm unless you have communicated with us about staying an extra night, in which case you should depart no later than Sunday at 12:00 p.m.**
 

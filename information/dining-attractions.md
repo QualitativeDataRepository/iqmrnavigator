@@ -136,11 +136,11 @@ You can buy some very basic groceries at CVS (next door to the Milton apartments
 {: .module-sub }
 
   - [ Syracuse Juneteenth Festival]( https://syracusejuneteenth.com/){: target="_blank"}  
-    The Syracuse Juneteenth Festival (June 18–20) features a Flag Raising Ceremony, two days of live gospel and R&B performances at Clinton Square, food and retail vendors, and a Victory Parade through downtown Syracuse on June 20.
+    The Syracuse Juneteenth Festival (usually held on the weekend around June 19; 2027 dates to be announced) features a Flag Raising Ceremony, two days of live gospel and R&B performances at Clinton Square, food and retail vendors, and a Victory Parade through downtown Syracuse.
   - [ Wescott Arts Trail]( https://westcottcc.org/westcott-art-trail/){: target="_blank"}  
-    June 20: If you want to explore Syracuse's most walkable neighborhood, this event (which showcases local artists and artisans) is a good way. Saturday, June 20th, from 10:00 am – 5:00 pm.
+    If you want to explore Syracuse's most walkable neighborhood, this event (which showcases local artists and artisans) is a good way. Usually held on a Saturday in June; 2027 date to be announced.
   - [Syracuse Polish Fest](https://polishscholarship.org/){: target="_blank"}  
-    June 12–14: Syracuse has a wide array of festivals celebrating its many immigrant communities. Many of the festivals, including this one, are downtown at Clinton Square. This one will have Polka and Pierogi.
+    Mid-June (2027 dates to be announced): Syracuse has a wide array of festivals celebrating its many immigrant communities. Many of the festivals, including this one, are downtown at Clinton Square. This one will have Polka and Pierogi.
 
 ### Other Local Attractions
 {: .module-sub }

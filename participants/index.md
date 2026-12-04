@@ -6,10 +6,10 @@ title: Participant Information
 OVERVIEW
 --------
 
-We look forward to welcoming you to Syracuse University for the Institute for Qualitative and Multi-Method Research (IQMR) 2026!
+We look forward to welcoming you to Syracuse University for the Institute for Qualitative and Multi-Method Research (IQMR) 2027!
 Please review carefully the information included on this page. Email Sebastian Karcher (skarcher@syr.edu) with any questions you have.
-You will arrive in Syracuse on Saturday June 13, and IQMR will commence on Sunday June 14. There will be a three-day break from Friday, June 19 (“Juneteenth”) through Sunday June 21. No classes are scheduled on these days and students are free to make their own arrangements.After the weekend break, IQMR will continue on the morning of Monday June 22 and run until late afternoon on Friday, June 26. You will depart late afternoon or evening on Friday, or on Saturday, June 27.
-Excluding break days (June 19, 20, and 21), the Institute will run full time from early morning on Sunday June 14 until 5:00pm on Friday June 26. Except for illness or other type of emergency, you are expected to attend all Institute sessions. We – and your fellow participants – will arrange multiple extracurricular sessions and activities. These may draw everyone together, or gather participants interested in a particular region or research technique, for instance. We strongly encourage you to partake in these activities, network, and capitalize on all that IQMR has to offer!
+You will arrive in Syracuse on Sunday June 13, and IQMR will commence on Monday June 14. There will be a two-day weekend break on Saturday, June 19 and Sunday, June 20. No classes are scheduled on these days and students are free to make their own arrangements. After the weekend break, IQMR will continue on the morning of Monday June 21 and run until late afternoon on Friday, June 25. You will depart late afternoon or evening on Friday, or on Saturday, June 26.
+Excluding break days (June 19 and 20), the Institute will run full time from early morning on Monday June 14 until 5:00pm on Friday June 25. Except for illness or other type of emergency, you are expected to attend all Institute sessions. We – and your fellow participants – will arrange multiple extracurricular sessions and activities. These may draw everyone together, or gather participants interested in a particular region or research technique, for instance. We strongly encourage you to partake in these activities, network, and capitalize on all that IQMR has to offer!
 
 
 PARTICIPANT RESPONSIBILITIES
@@ -77,7 +77,7 @@ tr, td{padding-top:  0.25rem;
 </tr>
 <tr class="odd">
 <td>Complete any required prerequisites for the modules you have decided to take</td>
-<td>Two modules (Ethnographic Methods and Intro to Text as Data) have modest prerequisites</td>
+<td>Some modules (e.g., Ethnographic Methods) have modest prerequisites</td>
 <td>May 26</td>
 <td>June 14</td>
 <td><a href="/participants/module-prerequisites">Module prerequisites</a></td>
@@ -112,7 +112,7 @@ tr, td{padding-top:  0.25rem;
 CHOOSING WHICH MODULES TO TAKE
 ------------------------------
 
-A typical instructional day at IQMR comprises three 90-minute instructional sessions focused on a particular topic (a "module") (as well as breaks and a research design discussion group session, outlined below). On most days, participants choose one from among four modules (e.g., process tracing, different fieldwork techniques, or text as data). Thus for the nine instructional days (excluding the first Sunday), participants will select nine modules to take from the 36 offered. [More information on how to choose which modules to take](/participants/choosing-modules).
+A typical instructional day at IQMR comprises three 90-minute instructional sessions focused on a particular topic (a "module") (as well as breaks and a research design discussion group session, outlined below). On most days, participants choose one from among four modules (e.g., process tracing, different fieldwork techniques, or text as data). Thus for the nine instructional days (excluding the first Monday), participants will select nine modules to take from the 36 offered. [More information on how to choose which modules to take](/participants/choosing-modules).
 
 MODULE PREREQUISITES
 --------------------
@@ -153,7 +153,7 @@ All IQMR attendees will stay in two or four-bedroom suites in [Milton Hall](http
 COMMUNICATIONS
 --------------
 
-IQMR leadership will mainly communicate with you via the **IQMR 2026 group chat on Slack**. You should have received an email  from Slack asking you to accept an invitation to join the chat/channel.  We will also end emails with the most critical information, but it will be essential for you to join the Slack chat/channel and to keep an eye on it during the Institute.
+IQMR leadership will mainly communicate with you via the **IQMR 2027 group chat on Slack**. You should have received an email  from Slack asking you to accept an invitation to join the chat/channel.  We will also end emails with the most critical information, but it will be essential for you to join the Slack chat/channel and to keep an eye on it during the Institute.
 
 GETTING TO SYRACUSE
 --------------
@@ -178,7 +178,7 @@ Breakfast is provided for you on all instructional days in the Maxwell Commons (
 We also provide twice-daily coffee breaks with complimentary tea/coffee and light refreshments
 On each instructional day, you are on your own for lunch and dinner; there are a variety of venues nearby the Syracuse University campus.
 
-There will be three organized lunches that will be announced once the Institute starts. There will also be an organized complimentary dinner on Monday, June 15, 6pm, as well as a closing reception on Thursday, June 25, in the Maxwell Foyer.
+There will be three organized lunches that will be announced once the Institute starts. There will also be an organized complimentary dinner on Tuesday, June 15, 6pm, as well as a closing reception on Thursday, June 24, in the Maxwell Foyer.
 
 
 ATTIRE

@@ -11,19 +11,19 @@ Please contact Diana Kapiszewski ([dk784@georgetown.edu](mailto:dk784@georgetown
 
 ## Overall Schedule
 
-- **Saturday, June 20** — "Advances in Qualitative and Multi-Method Research"
-  - 8:00am to 12:45pm — Workshop (VIRTUAL)
+- **Saturday, June 19** — "Advances in Qualitative and Multi-Method Research"
+  - Workshop (times and format to be announced)
   - 6:00pm — Dinner at Sebastian Karcher's home
 
-- **Sunday, June 21** — Emerging Methodologists Workshop
+- **Sunday, June 20** — Emerging Methodologists Workshop
   - 9:00am to 5:30pm — Workshop
   - 6:30pm — Dinner for workshop participants (location TBD)
 
 ## Travel to and from Syracuse
 
-Travel to and from Syracuse is paid for by IQMR. We ask that participants book their own round-trip economy class travel to and from Syracuse. Travel arrangements should be made by **April 15, 2026**.
+Travel to and from Syracuse is paid for by IQMR. We ask that participants book their own round-trip economy class travel to and from Syracuse. Travel arrangements should be made by **April 15, 2027**.
 
-Since the EMW begins early in the morning on June 21, we ask that participants **please arrive on Saturday, June 20**. Likewise, as the workshop concludes in the late afternoon on Sunday, and there will be some festivities that evening, we encourage participants to book return travel for Monday, June 22.
+Since the EMW begins early in the morning on June 20, we ask that participants **please arrive on Saturday, June 19**. Likewise, as the workshop concludes in the late afternoon on Sunday, and there will be some festivities that evening, we encourage participants to book return travel for Monday, June 21.
 
 Participants who are flying should book economy-class round-trip tickets into and out of [Syracuse Hancock International Airport](https://syrairport.org/) (SYR). Please secure the most economical rate that you can. Participants who are flying domestically should check with Diana or Sebastian before booking round-trip travel costing more than $800; participants who are flying internationally should check with Diana or Sebastian before booking round-trip travel costing more than $1,500.
 

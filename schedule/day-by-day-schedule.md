@@ -3,145 +3,112 @@ layout: page
 title: Day-by-Day Schedule
 ---
 
-## Sunday, June 15
+## Monday, June 14
 
--   Unified sessions\
-    > Instructors: James Mahoney, Jaye Seawright and Lisa Wedeen
+-   Unified Sessions
 
-## Monday, June 16
+## Tuesday, June 15
 
--   Module Section A: Preparing for Fieldwork and Operating in the Field\
-    > Instructors: Diana Kapiszewski and Lauren MacLean
+-   Module Section A: Integrating Qualitative Methods and Natural Experiments I\n    > Instructor: Christopher Carter
 
--   Module Section B: Text as Data\
-    > Instructor: Fiona Shen-Bayh
+-   Module Section B: Geographic Information Systems I\n    > Instructor: Jonnell Robinson
 
--   Module Section C: Logic of Qualitative Methods I\
-    > Instructors: James Mahoney, Gary Goertz and Laura Garcia
+-   Module Section C: Qualitative Causal Inference I\n    > Instructor: David Waldner
 
--   Module Section D: Interpretive Methods I\
-    > Instructors: Lisa Wedeen and William Mazzarella
+-   Module Section D: Interpretive Methods I\n    > Instructors: Lisa Wedeen and Yuna Blajer de la Garza
 
-## Tuesday, June 17
 
--   Module Section A: Research Ethics, Surveys, and Interviews\
-    > Instructors: Diana Kapiszewski and Lauren MacLean
+## Wednesday, June 16
 
--   Module Section B: Text as Data\
-    > Instructor: Fiona Shen-Bayh
+-   Module Section A: Integrating Qualitative Methods and Natural Experiments II\n    > Instructor: Christopher Carter
 
--   Module Section C: Logic of Qualitative Methods II\
-    > Instructors: James Mahoney, Gary Goertz and Laura Garcia
+-   Module Section B: Geographic Information Systems II\n    > Instructor: Jonnell Robinson
 
--   Module Section D: Interpretive Methods II\
-    > Instructors: Lisa Wedeen and William Mazzarella
+-   Module Section C: Qualitative Causal Inference II\n    > Instructor: David Waldner
 
-## Wednesday, June 18
+-   Module Section D: Interpretive Methods II\n    > Instructors: Lisa Wedeen and Yuna Blajer de la Garza
 
--   Module Section A: Interviews, Focus Groups, and Observation\
-    > Instructors: Diana Kapiszewski and Lauren MacLean
 
--   Module Section B: Qualitative Causal Inference\
-    > Instructors: David Waldner and Ezequiel Gonzalez-Ocantos
+## Thursday, June 17
 
--   Module Section C: Comparative Historical Analysis I\
-    > Instructor: Marcus Kreuzer
+-   Module Section A: Text as Data I\n    > Instructor: TBD
 
--   Module Section D: Interpretation and History I\
-    > Instructor: Amel Ahmed
+-   Module Section B: Bayesian Inference for Qualitative Research I\n    > Instructor: Tasha Fairfield
 
-## Thursday, June 19
+-   Module Section C: Comparative Historical Analysis I\n    > Instructor: Marcus Kreuzer
 
--   Juneteenth holiday - No Sessions
+-   Module Section D: Logic of Qualitative Methods and Set Theory\n    > Instructors: James Mahoney and Gary Goertz
 
-## Friday, June 20
 
--   Module Section A: Interviews, Focus Groups, and Observation\
-    > Instructors: Diana Kapiszewski and Lauren MacLean
+## Friday, June 18
 
--   Module Section B: Qualitative Causal Inference\
-    > Instructors: David Waldner and Ezequiel Gonzalez-Ocantos
+-   Module Section A: Text as Data II\n    > Instructor: TBD
 
--   Module Section C: Comparative Historical Analysis II\
-    > Instructor: Marcus Kreuzer
+-   Module Section B: Bayesian Inference for Qualitative Research II\n    > Instructor: Tasha Fairfield
 
--   Module Section D: Interpretation and History II\
-    > Instructor: Amel Ahmed
+-   Module Section C: Comparative Historical Analysis II\n    > Instructor: Marcus Kreuzer
 
-## Saturday, June 21
+-   Module Section D: Concepts and Conceptualization\n    > Instructors: James Mahoney and Gary Goertz
+
+
+## Saturday, June 19
 
 -   Authors Workshop -- Advances in Qualitative and Multi-Method Research
 
-## Sunday, June 22
+## Sunday, June 20
 
 -   Authors Workshop -- Emerging Methodologists Workshop
 
-## Monday, June 23
+## Monday, June 21
 
--   Module Section A: Integrating Qualitative and Experimental Methods I\
-    > Instructors: Christopher Carter, Charles Crabtree, Tesalia Rizzo, Guadelupe Tunon
+-   Module Section A: Introduction to Fieldwork\n    > Instructors: TBD
 
--   Module Section B: Causal Inference from Causal Models I\
-    > Instructor: Alan Jacobs
+-   Module Section B: Process Tracing and Typological Theories I\n    > Instructor: Andrew Bennett
 
--   Module Section C: Choosing Spatial Units of Analysis\
-    > Instructor: Hillel Soifer
+-   Module Section C: Community-Engaged Research I\n    > Instructor: Jamila Michener
 
--   Module Section D: Ethnographic Methods I\
-    > Instructors: Sarah Parkinson and Kanisha Bond
+-   Module Section D: Approaches to Coding Qualitative Data\n    > Instructor: Milli Lake
 
-## Tuesday, June 24
 
--   Module Section A: Integrating Qualitative and Experimental Methods II\
-    > Instructors: Christopher Carter, Charles Crabtree, Tesalia Rizzo, Guadelupe Tunon
+## Tuesday, June 22
 
--   Module Section B: Causal Inference from Causal Models II\
-    > Instructor: Alan Jacobs
+-   Module Section A: Fieldwork: Interviews and Derivatives\n    > Instructors: TBD
 
--   Module Section C: Bayesian Inference for Qualitative Research II\
-    > Instructor: Tasha Fairfield
+-   Module Section B: Process Tracing and Typological Theories II\n    > Instructor: Andrew Bennett
 
--   Module Section D: Ethnographic Methods II\
-    > Instructors: Sarah Parkinson and Kanisha Bond
+-   Module Section C: Community-Engaged Research II\n    > Instructor: Jamila Michener
 
-## Wednesday, June 25
+-   Module Section D: Qualitative Comparative Analysis I\n    > Instructor: Ioana-Elena Oana
 
--   Module Section A: Integrating Qualitative and Experimental Methods III\
-    > Instructors: Christopher Carter, Charles Crabtree, Tesalia Rizzo, Guadelupe Tunon
 
--   Module Section B: Causal Inference from Causal Models III\
-    > Instructor: Alan Jacobs
+## Wednesday, June 23
 
--   Module Section C: Bayesian Inference for Qualitative Research III\
-    > Instructor: Tasha Fairfield
+-   Module Section A: Less-Interactive Fieldwork: Archival Research and Observation\n    > Instructors: TBD
 
--   Module Section D: Ethnographic Methods III\
-    > Instructors: Sarah Parkinson and Kanisha Bond
+-   Module Section B: Multi-Method Research I\n    > Instructor: Jaye Seawright
 
-## Thursday, June 26
+-   Module Section C: Ethnographic Methods I\n    > Instructors: Sarah Parkinson and Kanisha Bond
 
--   Module Section A: Geographic Information Systems I\
-    > Instructor: Jonnell Robinson
+-   Module Section D: Qualitative Comparative Analysis II\n    > Instructor: Ioana-Elena Oana
 
--   Module Section B: Multi-Method Research I\
-    > Instructor: Jaye Seawright
 
--   Module Section C: Process Tracing and Typological Theories I\
-    > Instructor: Andrew Bennett
+## Thursday, June 24
 
--   Module Section D: Re-thinking Small-N Comparisons I\
-    > Instructor: Nicholas Rush
+-   Module Section A: Interpretation and History I\n    > Instructor: Amel Ahmed
 
-## Friday, June 27
+-   Module Section B: Multi-Method Research II\n    > Instructor: Jaye Seawright
 
--   Module Section A: Geographic Information Systems II\
-    > Instructor: Jonnell Robinson
+-   Module Section C: Ethnographic Methods II\n    > Instructors: Sarah Parkinson and Kanisha Bond
 
--   Module Section B: Multi-Method Research II\
-    > Instructor: Jaye Seawright
+-   Module Section D: Re-thinking Small-N Comparisons I\n    > Instructor: Nicholas Rush Smith
 
--   Module Section C: Process Tracing and Typological Theories II\
-    > Instructor: Andrew Bennett
 
--   Module Section D: Re-thinking Small-N Comparisons II\
-    > Instructor: Nicholas Rush Smith
+## Friday, June 25
+
+-   Module Section A: Interpretation and History II\n    > Instructor: Amel Ahmed
+
+-   Module Section B: Multi-Method Research III\n    > Instructor: Jaye Seawright
+
+-   Module Section C: Ethnographic Methods III\n    > Instructors: Sarah Parkinson and Kanisha Bond
+
+-   Module Section D: Re-thinking Small-N Comparisons II\n    > Instructor: Nicholas Rush Smith

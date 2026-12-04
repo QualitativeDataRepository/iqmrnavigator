@@ -1,11 +1,11 @@
 ---
 layout: page
-title: Geographic Information Systems (Modules 12, 16)
+title: Geographic Information Systems (Modules 2, 6)
 ---
 
-Wednesday, June 17; Thursday, June 18
+Tuesday, June 15; Wednesday, June 16
 {: #module-date}
-Hinds Hall, Room 013
+Location TBA
 {: .module-location}
 
 **Jonnell Robinson (Syracuse University)**
@@ -14,8 +14,8 @@ The module sequence introduces participants to Geographic Information Systems (G
 
 ***Participants may enter the module sequence after it has begun, but their doing so is discouraged.***
 
-## Geographic Information Systems I (M12, June 17)
-{: #m12 .module-sub }
+## Geographic Information Systems I (M2, June 15)
+{: #m2 .module-sub }
 
 ### 8:45am - 10:15am – Enhancing Qualitative Social Science Research with GIS
 
@@ -77,8 +77,8 @@ Suggested readings:
 
   - Gregory, I. N., & Geddes, A. (2014). *Toward spatial humanities: Historical GIS and spatial history*. Indiana University Press.
 
-## Geographic Information Systems II (M16, June 18)
-{: #m16 .module-sub }
+## Geographic Information Systems II (M6, June 16)
+{: #m6 .module-sub }
 
 ### 8:45am - 10:15am – Open Source Mapping Tools
 

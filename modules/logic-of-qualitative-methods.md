@@ -1,23 +1,23 @@
 ---
 layout: page
-title: Logic of Qualitative Methods (Modules 1, 5, 9)
+title: Logic of Qualitative Methods (Modules 12, 16)
 ---
 
-Monday, June 15; Tuesday, June 16; Wednesday, June 17
+Thursday, June 17; Friday, June 18
 {: #module-date}
-Eggers Hall, Room 032
+Location TBA
 {: .module-location}
 
 **James Mahoney (Northwestern University), Gary Goertz (Independent Researcher)**
 
-These three modules discuss qualitative methodology by using logic as a foundation. They cover many classic and standard topics of qualitative methodology: necessary and sufficient conditions, small-N comparative methods, sequence analysis, concepts, typologies, process tracing, causal mechanisms, counterfactuals, critical junctures, sequences, narrative, and case selection. The modules also provide the basic tools for a complete research design for a Ph.D. dissertation or book project.
+These two modules discuss qualitative methodology by using logic as a foundation. They cover many classic and standard topics of qualitative methodology: necessary and sufficient conditions, small-N comparative methods, sequence analysis, concepts, typologies, process tracing, causal mechanisms, counterfactuals, critical junctures, sequences, narrative, and case selection. The modules also provide the basic tools for a complete research design for a Ph.D. dissertation or book project.
 
-The first module (led by James Mahoney) provides an introduction to logic and set theory, summarizes classic small-N methodologies, discusses a regularity theory of causality, and presents counterfactual analysis as a tool for evaluating hypotheses. The second module (led jointly by Gary Goertz and James Mahoney) focuses on concepts, within-case causal analysis, and temporality and sequence analysis. The final module (led by Gary Goertz) consists of three sessions on Large-N Qualitative Analysis (LNQA). This methodology involves process tracing, i.e., within-case causal inference, with a goal of systematic causal generalization across the cases.
+The first module (led by James Mahoney) provides an introduction to logic and set theory, summarizes classic small-N methodologies, discusses a regularity theory of causality, and presents counterfactual analysis as a tool for evaluating hypotheses. The second module (led jointly by Gary Goertz and James Mahoney) focuses on concepts, within-case causal analysis, and temporality and sequence analysis.
 
 ***Participants may enter the module sequence after it has begun.***
 
-## The Set-Theoretic Foundations of Qualitative Research (M1, June 15)
-{: #m1 .module-sub }
+## The Set-Theoretic Foundations of Qualitative Research (M12, June 17)
+{: #m12 .module-sub }
 
 This module discusses qualitative methodology and research from the perspective of logic and set theory. It begins with an introduction to logic and set theory, focusing on how logical ideas underpin qualitative research in practice. A central theme is that much can be gained from using logic explicitly rather than implicitly. In the second session, James Mahoney draws on his own current research on Radical Political Transformations to illustrate the use of various qualitative methods. He emphasizes the ways in which a wide variety of methods can be understood and enhanced through set theory. Finally, the third section focuses on counterfactual analysis, which is a crucial methodology for within-case causal analysis in qualitative research. Several tools for carrying out counterfactual analysis are discussed.
 
@@ -65,8 +65,8 @@ Suggested readings:
 
   - Luis Schenoni, Sean Braniff, and Jorge Battaglino, "Was the Malvinas/Falklands a Diversionary War? A Prospect-Theory Representation of Argentina's Decline," *Security Studies* 29 (2020), pp. 34-63.
 
-## The Logic of Qualitative Research II (M5, June 16)
-{: #m5 .module-sub }
+## The Logic of Qualitative Research II (M16, June 18)
+{: #m16 .module-sub }
 
 ### 8:45am - 10:15am – Social Science Concepts
 
@@ -113,44 +113,3 @@ Suggested readings:
   - James Mahoney, Erin Kimball, and Kendra Koivu, "The Logic of Historical Explanation in the Social Sciences," *Comparative Political Studies* 42:1 (January 2009), pp. 114-146.
 
   - James Mahoney and Daniel Schensul, "Historical Context and Path Dependence," in Robert E. Goodin and Charles Tilly, eds., *Oxford Handbook of Contextual Political Analysis* (Oxford: Oxford University Press, 2006).
-
-## Large-N Qualitative Analysis (LNQA) (M9, June 17)
-{: #m9 .module-sub }
-
-### 8:45am - 10:15am – An Introduction to LNQA
-
-**Gary Goertz**
-
-The first module in the LNQA modules provides an overview of the basic methodology. The goal of the methodology is to generate valid generalizations where causal inference rests on within-case causal inference in individual cases. The basic components of LNQA include defining the scope of the generalization, thinking about regularities (particularly in a set theoretic manner), being explicit about the causal mechanism, and then doing within-case causal inference. The end result is a valid generalization where causal inference is based on within-case analysis as opposed to cross-case analysis.
-
-**Required readings:**
-
-  - Gary Goertz and Stephen Haggard, *Large-N Qualitative Analysis (LNQA)* (Princeton: Princeton University Press, 2027), Introduction.
-
-  - Gary Goertz and Stephen Haggard, "Large-N Qualitative Analysis (LNQA)." *Perspectives on Politics* 2 (2023):1221-1239.
-
-Suggested reading:
-
-  - Gary Goertz and Stephen Haggard, *Large-N Qualitative Analysis (LNQA)* (Princeton: Princeton University Press, 2027), chapters 2-6.
-
-### 1:30pm - 3:00pm – Theorizing and Diagraming Causal Theories and Mechanisms
-
-**Gary Goertz**
-
-LNQA is a theory-intensive and causal mechanism-intensive methodology. In order to do process tracing successfully, one needs a clear theory and mechanism. In addition, a clear theory and mechanism is essential for defining the scope of the generalization. The best way to think about, do, and present causal mechanisms is via figures. This module constitutes an introduction not only to doing mechanism figures but also to theorizing in general.
-
-**Required reading:**
-
-  - Gary Goertz and Stephen Haggard, *Large-N Qualitative Analysis (LNQA)* (Princeton: Princeton University Press, 2027), chapter 5.
-
-### 3:30pm - 5:00pm – Multimethod-LNQA (M-LNQA)
-
-**Gary Goertz**
-
-Multimethod research has become a standard practice within comparative politics and international relations. Typically, this means combining case studies with statistical analysis. Multimethod LNQA (M-LNQA) presents a new and quite different approach for how to do this. It takes the basic apparatus of regular LNQA and applies it in the context of an existing statistical analysis. Unlike traditional approaches, causal inference with M-LNQA not only relies on the statistical analysis but also the systematic within-case analysis from LNQA. In this way, the methodology provides a novel approach to dealing with issues of causal inference with observational data. The module presents the basic outline of the methodology using a recent analysis (Leiziger et al. 2025) on ethnic group grievances and civil war occurrence.
-
-**Required readings:**
-
-  - Gary Goertz and Stephen Haggard, *Large-N Qualitative Analysis (LNQA)* (Princeton: Princeton University Press, 2027), chapter 10.
-
-  - Leipziger, Lasse Egendal, Lasse Lykke Rørbæk, and Svend-Erik Skaaning. "Does Ethnopolitical Exclusion Cause Civil War Onset via Grievances? Evidence from 15 Case Studies." *Perspectives on Politics* 23 (2025): 1–18.

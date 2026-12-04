@@ -9,7 +9,7 @@ Overview
 Materials to Provide to IQMR 
 ----------------------------
 
-Please keep in mind the following due dates for materials related to the modules you will teach at IQMR 2026. The more closely you follow this schedule the more smoothly IQMR will run!
+Please keep in mind the following due dates for materials related to the modules you will teach at IQMR 2027. The more closely you follow this schedule the more smoothly IQMR will run!
 
 -   **MARCH 15:** Module sequence description
     -   Update or add a description of your [module sequence to this Google Doc](https://docs.google.com/document/d/1N36CjxfIinW9W0-RUfow8LA8qYq8FrdU_P3nDd779K4/edit?tab=t.0#heading=h.mowhwuvkliet).
@@ -21,7 +21,7 @@ Please keep in mind the following due dates for materials related to the modules
 
 -   **MAY 1**: Face book photo
     -   To help participants meet and network with each other and with instructors, we publish a face book of all instructors and attendees.
-    -   Email a photo to Diana ([dk784@georgetown.edu](mailto:dk784@georgetown.edu)) OR email confirmation that the photo in the IQMR 2024 face book is acceptable;
+    -   Email a photo to Diana ([dk784@georgetown.edu](mailto:dk784@georgetown.edu)) OR email confirmation that the photo in a previous IQMR face book is acceptable;
         -   **NOTE**: if we have a photo and you do not send a new photo, we will use the photo we have
 
 

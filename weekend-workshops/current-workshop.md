@@ -36,7 +36,7 @@ The EMW Virtual Workshop (EMW-V) is held each spring for current and former EMW 
 
 ---
 
-## EMW at IQMR — Sunday, June 21, 2026
+## EMW at IQMR — Sunday, June 20, 2027
 
 Eggers Hall, Maxwell School, Syracuse University
 

@@ -58,7 +58,7 @@ Saturday/Sunday 11 a.m. - 5 p.m.
 The pool is open Monday through Friday from 11 a.m. to 2 p.m.
 
 
-Both the gym and the pool will be closed on June 19 in recognition of the Juneteenth holiday.
+Gym and pool hours may change around the Juneteenth holiday (June 19).
 
 ON-CAMPUS FOOD OPTIONS
 ----

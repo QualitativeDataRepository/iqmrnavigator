@@ -1,6 +1,6 @@
 ---
 layout: page
-title: IQMR 2026 Team
+title: IQMR 2027 Team
 ---
 
 **Nareh M. Aseyan, IQMR Coordinator** - [nmaesyan@syr.edu](mailto:nmaesyan@syr.edu)

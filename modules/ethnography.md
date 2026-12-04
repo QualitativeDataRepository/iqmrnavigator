@@ -1,11 +1,11 @@
 ---
 layout: page
-title: Ethnographic Methods (Modules 20, 24, 28)
+title: Ethnographic Methods (Modules 27, 31, 35)
 ---
 
-Monday, June 22; Tuesday, June 23; Wednesday, June 24
+Wednesday, June 23; Thursday, June 24; Friday, June 25
 {: #module-date}
-Eggers Hall, Room 018
+Location TBA
 {: .module-location}
 
 **Kanisha D. Bond (SUNY Binghamton), Sarah E. Parkinson (Johns Hopkins University)**
@@ -34,8 +34,8 @@ Before coming to IQMR, spend at least four hours intentionally observing and/or 
 
 - Understand that any notes you take do not qualify as human subjects research, do not have IRB approval, are not legally protected from subpoena, and could be used as evidence against you or those you observe by authorities. Please use this knowledge to inform your choice of observation site.
 
-## Ethnographic Methods I: The "Political" in Political Ethnography (M20, June 22)
-{: #m20 .module-sub }
+## Ethnographic Methods I: The "Political" in Political Ethnography (M27, June 23)
+{: #m27 .module-sub }
 
 ### 8:45am - 10:15am – Introduction to Ethnography and Ethnographic Methods
 
@@ -103,8 +103,8 @@ Recommended readings:
 
   - Geleta, Esayas B. 2013. "The politics of identity and methodology in African development ethnography." *Qualitative Research* 14(1): 131–146. DOI: 10.1177/1468794112468469
 
-## Ethnographic Methods II: Design, Technique, and Practice (M24, June 23)
-{: #m24 .module-sub }
+## Ethnographic Methods II: Design, Technique, and Practice (M31, June 24)
+{: #m31 .module-sub }
 
 ### 8:45am - 10:15am – Siting Ethnography and Ethnographic Work
 
@@ -176,8 +176,8 @@ Recommended readings:
 
   - Sreekanta, Vani, David Mwambari, Simi Mehta, and Madhurima Majumder. "The Unruly Arts of Ethnographic Refusal: Power, Politics, Performativity." *Fennia-International Journal of Geography* 201, no. 2 (2023): 169–82.
 
-## Ethnographic Methods III: Innovations and Reclamations in Ethnographic Methods (M28, June 24)
-{: #m28 .module-sub }
+## Ethnographic Methods III: Innovations and Reclamations in Ethnographic Methods (M35, June 25)
+{: #m35 .module-sub }
 
 ### 8:45am - 10:15am – Placing Ethnography: Designing Multi-Method(ological) Projects
 

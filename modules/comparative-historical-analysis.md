@@ -1,11 +1,11 @@
 ---
 layout: page
-title: Comparative Historical Analysis (Modules 10, 14)
+title: Comparative Historical Analysis (Modules 11, 15)
 ---
 
-Wednesday, June 17; Thursday, June 18
+Thursday, June 17; Friday, June 18
 {: #module-date}
-Eggers Hall, Room 010
+Location TBA
 {: .module-location}
 
 **Marcus Kreuzer (Villanova University)**
@@ -28,8 +28,8 @@ Overall, the module encourages students to explore the complex interplay between
 
 ***Participants may enter the module sequence after it has begun, but their doing so is discouraged.***
 
-## Comparative Historical Analysis I (M10, June 17)
-{: #m10 .module-sub }
+## Comparative Historical Analysis I (M11, June 17)
+{: #m11 .module-sub }
 
 ### 8:45am - 10:15am – Thinking Historically: Problematizing History and Geography
 
@@ -87,8 +87,8 @@ Suggested readings:
 
   - Soss, Joe. 2018. "On Casing a Study versus Studying a Case." *Qualitative and Multi-Method Research* 16(1): 21–27.
 
-## Comparative Historical Analysis II (M14, June 18)
-{: #m14 .module-sub }
+## Comparative Historical Analysis II (M15, June 18)
+{: #m15 .module-sub }
 
 ### 8:45am - 10:15am – Longue Durée Analysis: Temporal Broadening and Exploring
 

@@ -1,11 +1,11 @@
 ---
 layout: page
-title: Community-Engaged Research (Modules 3, 7)
+title: Community-Engaged Research (Modules 19, 23)
 ---
 
-Monday, June 15; Tuesday, June 16
+Monday, June 21; Tuesday, June 22
 {: #module-date}
-Eggers Hall, Room 018
+Location TBA
 {: .module-location}
 
 **Jamila Michener (Cornell University)**
@@ -14,8 +14,8 @@ This module offers conceptual, theoretical, and practical insights on how to con
 
 *Participants are strongly encouraged to attend the full module sequence (though they may enter the sequence after it has begun if necessary).*
 
-## Community-Engaged Research I (M3, June 15)
-{: #m3 .module-sub }
+## Community-Engaged Research I (M19, June 21)
+{: #m19 .module-sub }
 
 This module will focus on understanding what Community Engaged Research (CEnR) is, how it is distinct, when it is appropriate (and when it is not), and what challenges it involves.
 
@@ -63,8 +63,8 @@ Suggested readings:
 
   - Abhilash Kantamneni, Richelle L. Winkler, and Kirby Calvert, "Incorporating Community: Opportunities and Challenges in Community Engaged Research."
 
-## Community-Engaged Research II (M7, June 16)
-{: #m7 .module-sub }
+## Community-Engaged Research II (M23, June 22)
+{: #m23 .module-sub }
 
 This module will focus on learning from specific case studies (i.e., research that has been conducted using a community engaged approach). In this module, we will also work together to develop ideas for community engaged studies that students can apply in their own research.
 

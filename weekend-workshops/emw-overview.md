@@ -19,6 +19,6 @@ We aim to build a network of support and mentorship to encourage junior scholars
 
 The EMW was funded through 2025 by the National Science Foundation, and supported by the APSA Qualitative and Multi-Method Research section; it also receives multiple types of support from IQMR / CQMI.
 
-The EMW takes place on **Sunday, June 21, 2026** at Syracuse University.
+The EMW takes place on **Sunday, June 20, 2027** at Syracuse University.
 
 For questions about the EMW, contact the organizers at [emw.qmer@gmail.com](mailto:emw.qmer@gmail.com).

@@ -3,9 +3,9 @@ layout: page
 title: Process Tracing and Typological Theories (Modules 18, 22)
 ---
 
-Monday, June 22; Tuesday, June 23
+Monday, June 21; Tuesday, June 22
 {: #module-date}
-Eggers Hall, Room 010
+Location TBA
 {: .module-location}
 
 **Andy Bennett (Georgetown University)**
@@ -16,7 +16,7 @@ This module begins with the philosophy of science of causal mechanisms and the b
 
 ***Participants may enter the module sequence after it has begun, but their doing so is discouraged.***
 
-## Process Tracing and Typological Theories I (M18, June 22)
+## Process Tracing and Typological Theories I (M18, June 21)
 {: #m18 .module-sub }
 
 This module introduces the philosophical basis of process tracing and the basics of case study research design. It then outlines the methods of process tracing, including an introduction to formal Bayesian process tracing, and typological theorizing.
@@ -37,7 +37,7 @@ Suggested readings:
 
 ### 1:30pm - 3:00pm – Traditional and Formal Bayesian Process Tracing
 
-This session outlines the method of process tracing and provides a brief introduction to formal Bayesian process tracing (those interested in learning further about formal Bayesian process tracing are highly encouraged to take Tasha Fairfield's module on this topic, M31 and M35 in the second week of the institute on Thursday and Friday).
+This session outlines the method of process tracing and provides a brief introduction to formal Bayesian process tracing (those interested in learning further about formal Bayesian process tracing are highly encouraged to take Tasha Fairfield's module on this topic, M10 and M14 in the first week of the institute on Thursday and Friday).
 
 **Required readings:**
 
@@ -57,7 +57,7 @@ This session outlines the method of typological theorizing and discusses the way
 
   - Excerpt from Andrew Bennett, "New Developments in Case Study Methods for Institutional Economics," forthcoming in Mary Shirley and Claude Menard, eds., *Handbook of New Institutional Economics*, Second Edition, pp. 6-14
 
-## Process Tracing and Typological Theories II (M22, June 23)
+## Process Tracing and Typological Theories II (M22, June 22)
 {: #m22 .module-sub }
 
 This module focuses on exercises in traditional and formal Bayesian process tracing, and in the final session we will discuss examples of typological theories posed by students in the module.
